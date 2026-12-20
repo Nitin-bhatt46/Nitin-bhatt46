@@ -1,101 +1,115 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F6FEB&height=190&section=header&text=Nitin%20Bhatt&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20AI%20Software%20Engineer&descAlignY=58&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:171717,50:8F3438,100:FF5A5F&height=200&section=header&text=Nitin%20Bhatt&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20AI%20Software%20Engineer&descAlignY=58&descSize=18" width="100%" />
 
-### Building web applications, AI-powered features & cloud solutions.
+### Turning engineering challenges into measurable outcomes.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nitin-bhatt46)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/NITINBH46750809)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nitinbhattsns@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nitin-bhatt46)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-FF5A5F?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nitin-bhatt-962356260/)
+[![X](https://img.shields.io/badge/X-171717?style=for-the-badge&logo=x&logoColor=white)](https://x.com/NITINBH46750809)
+[![Email](https://img.shields.io/badge/Email-8F3438?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nitinbhattsns@gmail.com)
 
 </div>
 
-## 👋 About Me
+## 👋 Introduction
 
-I'm a **Full Stack AI Software Engineer** with 1+ year of professional experience building and maintaining web applications, integrating AI capabilities, and working with AWS cloud infrastructure.
+I'm a **Full Stack AI Software Engineer** with 1+ year of professional experience building web applications, integrating AI-powered capabilities and working with cloud infrastructure.
 
-I enjoy working across the engineering lifecycle — from building responsive interfaces and backend APIs to integrating LLM-powered workflows, deploying applications, and troubleshooting production-related issues.
+I work across the application lifecycle — understanding requirements, developing frontend experiences and backend services, integrating LLM-powered workflows, deploying applications and investigating performance or runtime issues.
 
-My approach is simple: **understand the problem, build the right solution, and keep improving how the system works.**
+I care about more than getting features to work. I want to understand **where systems lose time, where workflows create friction, and how engineering can produce measurable improvements.**
 
-I'm interested in opportunities with globally distributed engineering teams, particularly remote roles where I can contribute to real products and grow as an engineer.
+## 📊 Selected Engineering Outcomes
+
+<div align="center">
+
+| Measured response time | Optimized response time |
+|:---:|:---:|
+| **4.92s** | **0.495s** |
+| **6.77s** | **0.613s** |
+| **13.45s** | **1.20s** |
+
+### 958
+**Static pages generated in Next.js application builds**
+
+</div>
+
+*These are contributions made as part of collaborative engineering work; response-time measurements are from the development environment.*
 
 ## 💼 Professional Experience
 
 **Software Engineer — Divit Global Ventures**  
 *August 2025 – Present · Full-Time*
 
-- Develop and maintain full-stack applications using **React.js, Next.js, JavaScript and TypeScript**.
-- Build responsive, reusable UI components with **Tailwind CSS**.
-- Develop backend services and integrate REST APIs using **Node.js and Express.js**.
-- Work with **PostgreSQL, MongoDB and Amazon DynamoDB** for application data.
-- Integrate **OpenAI, Claude and Gemini APIs** to build AI-powered application features, LLM workflows, RAG-based workflows and agent capabilities.
-- Work with AWS services including **Lambda, API Gateway, Amplify, S3, CloudFront, Cognito and IAM**.
-- Create and modify **AWS SAM** templates and work on application deployment and infrastructure configuration.
-- Build and maintain CI/CD workflows using **GitHub Actions** and Docker.
-- Monitor and troubleshoot application and infrastructure issues using **CloudWatch and CloudTrail**.
-- Collaborate with senior engineers on requirements, debugging, code reviews and application maintenance.
+**Application Engineering**
+- Develop and maintain web applications using React.js, Next.js, JavaScript and TypeScript.
+- Build responsive, reusable interfaces with Tailwind CSS.
+- Develop Node.js and Express.js backend services and integrate REST APIs.
+- Work with PostgreSQL, MongoDB and Amazon DynamoDB.
+- Debug application issues and contribute to performance and code-quality improvements.
 
-## 📈 Engineering Contributions
+**AI-Powered Features**
+- Integrate OpenAI, Claude and Gemini APIs into application workflows.
+- Work on LLM-based features, prompt engineering, RAG workflows and AI agent capabilities.
+- Connect AI services with frontend and backend application components.
 
-- Contributed to application performance optimization, reducing measured development-environment response times:
-  - **4.92s → 0.495s**
-  - **6.77s → 0.613s**
-  - **13.45s → 1.20s**
-- Contributed to Next.js application builds that successfully generated **958 static pages**.
-- Worked on automated deployment workflows using **AWS SAM and GitHub Actions**.
-- Contributed to cloud-based application development involving serverless computing, database integration, content delivery and monitoring.
+**Cloud & Delivery**
+- Work with AWS Lambda, API Gateway, Amplify, S3, CloudFront, Cognito and IAM.
+- Create and modify AWS SAM templates for serverless deployments.
+- Maintain CI/CD workflows using GitHub Actions and Docker.
+- Participate in releases, deployment troubleshooting and infrastructure configuration.
+- Use CloudWatch and CloudTrail for monitoring, troubleshooting and auditing.
 
-## 🛠️ Technology Stack
+**Engineering Collaboration**
+- Work with senior engineers to understand requirements and implement technical tasks.
+- Participate in debugging, code reviews and application maintenance.
+
+## 🛠️ Technologies I Use
 
 <div align="center">
 
-### Languages & Frontend
+**Frontend**
 <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,html,css,tailwind" />
 
-### Backend & Databases
+**Backend & Data**
 <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres" />
 
-### Cloud, DevOps & Tools
+**Cloud & Engineering**
 <img src="https://skillicons.dev/icons?i=aws,docker,githubactions,linux,git,github" />
 
 </div>
 
-**AI Engineering:** OpenAI API · Claude API · Gemini API · LLM Integration · RAG · Prompt Engineering · AI Agent Workflows
+**AI integrations:** OpenAI API · Claude API · Gemini API · LLM workflows · RAG · Prompt Engineering · AI Agents
 
-**Cloud & Infrastructure:** AWS Lambda · API Gateway · S3 · CloudFront · Amplify · Cognito · IAM · AWS SAM
+## 🚀 Project
 
-## 🚀 Selected Project
+**Structured Career Roadmaps**
 
-### Structured Career Roadmaps
+A responsive application that helps users explore structured learning paths and career roadmaps for software industry roles.
 
-A responsive web application designed to help users discover structured learning paths and career roadmaps for software industry roles.
-
-- Built with **React.js and Next.js**.
-- Focused on responsive UI and a clear learning experience.
+- Developed with React.js and Next.js.
+- Built a responsive interface focused on a clear learning experience.
 - Managed source code with Git and GitHub.
 - Deployed using Vercel.
-- Used AI-assisted development tools to accelerate implementation and explore solutions.
 
-## 🎯 Current Engineering Interests
+## 🔍 What I'm Focused On
 
-- Full-Stack Application Architecture
-- Generative AI & Agentic AI Engineering
-- LLM Integration, RAG & AI Workflows
-- AWS Cloud & Serverless Applications
-- CI/CD, Deployment & Production Reliability
-- System Design & Engineering Problem-Solving
+- Building dependable full-stack products.
+- Making AI features useful within real application workflows.
+- Improving application performance and reliability.
+- Understanding system behaviour, bottlenecks and operational friction.
+- Growing in cloud engineering, system design and agentic AI.
 
-## 🤝 Let's Connect
+## 🤝 Connect
 
-I'm open to connecting with software engineers, engineering leaders, founders and recruiters.
+I'm interested in connecting with engineering teams, product builders and recruiters working on real-world software challenges.
 
-**Interested in:** Full-Stack Software Engineer · AI Software Engineer · Generative AI Engineer · Remote Engineering Opportunities
+**Open to:** Full-Stack Software Engineer · AI Software Engineer · Generative AI Engineer · Remote Opportunities
 
 <div align="center">
 
-**Let's build useful software and solve meaningful problems.**
+### Build with purpose. Measure the impact. Improve continuously.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,100:0D1117&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF5A5F,100:171717&height=110&section=footer" width="100%" />
 
 </div>
