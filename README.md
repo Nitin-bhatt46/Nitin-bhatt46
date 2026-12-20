@@ -1,252 +1,101 @@
-# 👋 Hey, I'm Nitin Bhatt
+ <div align="center">
 
-### Aspiring Software Engineer • Full Stack Development • Developer Tools • Programming Languages
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F6FEB&height=190&section=header&text=Nitin%20Bhatt&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20AI%20Software%20Engineer&descAlignY=58&descSize=18" width="100%" />
 
-<p>
-  <a href="https://github.com/Nitin-bhatt46">
-    <img src="https://img.shields.io/badge/GitHub-Nitin--bhatt46-181717?style=for-the-badge&logo=github" />
-  </a>
-  <img src="https://img.shields.io/badge/Open%20to-Remote%20Opportunities-2ea44f?style=for-the-badge" />
-</p>
+### Building web applications, AI-powered features & cloud solutions.
 
-I'm an aspiring software engineer focused on **learning by building**.
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nitin-bhatt46)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/NITINBH46750809)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nitinbhattsns@gmail.com)
 
-I enjoy turning concepts into working software — from full-stack applications and backend services to developer tools, programming language projects, databases, and AI-powered experiments.
+</div>
 
-I'm still early in my professional journey, but I'm serious about building the **skills, projects, and engineering mindset** needed to become an excellent software engineer.
+## 👋 About Me
 
-> **Learn → Build → Understand → Improve → Repeat**
+I'm a **Full Stack AI Software Engineer** with 1+ year of professional experience building and maintaining web applications, integrating AI capabilities, and working with AWS cloud infrastructure.
 
----
+I enjoy working across the engineering lifecycle — from building responsive interfaces and backend APIs to integrating LLM-powered workflows, deploying applications, and troubleshooting production-related issues.
 
-## 🧑‍💻 About Me
+My approach is simple: **understand the problem, build the right solution, and keep improving how the system works.**
 
-I'm currently developing my foundation across software engineering with a strong interest in **full-stack development and the systems behind the applications we use every day**.
+I'm interested in opportunities with globally distributed engineering teams, particularly remote roles where I can contribute to real products and grow as an engineer.
 
-### What drives me
+## 💼 Professional Experience
 
-* 🧠 Understanding how software works, not only how to use frameworks
-* 🛠️ Learning through real projects and technical experiments
-* 🔍 Improving code through iteration, debugging, and problem solving
-* ⚙️ Exploring how frontend, backend, databases, and APIs fit together
-* 🧩 Building developer tools and programming language projects
-* 🤖 Exploring practical applications of AI and LLMs
-* 📈 Continuously improving my engineering fundamentals
+**Software Engineer — Divit Global Ventures**  
+*August 2025 – Present · Full-Time*
 
-### 🎯 Long-term Goal
+- Develop and maintain full-stack applications using **React.js, Next.js, JavaScript and TypeScript**.
+- Build responsive, reusable UI components with **Tailwind CSS**.
+- Develop backend services and integrate REST APIs using **Node.js and Express.js**.
+- Work with **PostgreSQL, MongoDB and Amazon DynamoDB** for application data.
+- Integrate **OpenAI, Claude and Gemini APIs** to build AI-powered application features, LLM workflows, RAG-based workflows and agent capabilities.
+- Work with AWS services including **Lambda, API Gateway, Amplify, S3, CloudFront, Cognito and IAM**.
+- Create and modify **AWS SAM** templates and work on application deployment and infrastructure configuration.
+- Build and maintain CI/CD workflows using **GitHub Actions** and Docker.
+- Monitor and troubleshoot application and infrastructure issues using **CloudWatch and CloudTrail**.
+- Collaborate with senior engineers on requirements, debugging, code reviews and application maintenance.
 
-Become a **strong, well-rounded software engineer** capable of designing, building, debugging, and maintaining real-world software.
+## 📈 Engineering Contributions
 
-I'm particularly interested in opportunities where I can **learn from experienced engineers, contribute to meaningful products, and grow through real engineering work.**
+- Contributed to application performance optimization, reducing measured development-environment response times:
+  - **4.92s → 0.495s**
+  - **6.77s → 0.613s**
+  - **13.45s → 1.20s**
+- Contributed to Next.js application builds that successfully generated **958 static pages**.
+- Worked on automated deployment workflows using **AWS SAM and GitHub Actions**.
+- Contributed to cloud-based application development involving serverless computing, database integration, content delivery and monitoring.
 
----
+## 🛠️ Technology Stack
 
-## ⚡ Tech Stack
+<div align="center">
 
-### 🎨 Frontend
+### Languages & Frontend
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,html,css,tailwind" />
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react" />
-</p>
+### Backend & Databases
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres" />
 
-Currently building and learning around:
+### Cloud, DevOps & Tools
+<img src="https://skillicons.dev/icons?i=aws,docker,githubactions,linux,git,github" />
 
-* Responsive web applications
-* Component-based development
-* JavaScript & TypeScript
-* React
-* Frontend architecture and application design
+</div>
 
----
+**AI Engineering:** OpenAI API · Claude API · Gemini API · LLM Integration · RAG · Prompt Engineering · AI Agent Workflows
 
-### ⚙️ Backend
+**Cloud & Infrastructure:** AWS Lambda · API Gateway · S3 · CloudFront · Amplify · Cognito · IAM · AWS SAM
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,python" />
-</p>
+## 🚀 Selected Project
 
-Exploring:
+### Structured Career Roadmaps
 
-* REST APIs
-* Backend services
-* Server-side development
-* Authentication & authorization
-* Application architecture
-* API integration
+A responsive web application designed to help users discover structured learning paths and career roadmaps for software industry roles.
 
----
+- Built with **React.js and Next.js**.
+- Focused on responsive UI and a clear learning experience.
+- Managed source code with Git and GitHub.
+- Deployed using Vercel.
+- Used AI-assisted development tools to accelerate implementation and explore solutions.
 
-### 🗄️ Database
+## 🎯 Current Engineering Interests
 
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb" />
-</p>
-
-Working with:
-
-* SQL & relational databases
-* PostgreSQL
-* MongoDB
-* Data modeling
-* Queries
-* Database integration
-
----
-
-### 🤖 AI
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python" />
-</p>
-
-Exploring:
-
-* Artificial Intelligence
-* Large Language Models
-* AI APIs
-* AI-assisted development
-* AI-powered applications
-* Practical LLM integration
-
----
-
-## 🚀 What I Build
-
-I use projects as a way to turn learning into **visible, practical engineering experience**.
-
-| Area                     | What I'm Exploring                                    |
-| ------------------------ | ----------------------------------------------------- |
-| 🌐 Full Stack            | Applications with frontend, backend, APIs & databases |
-| ⚙️ Backend               | APIs, services, authentication & application logic    |
-| 🛠️ Developer Tools      | Tools that improve developer workflows                |
-| 🔤 Programming Languages | Exploring language design and implementation          |
-| 🤖 AI                    | LLMs, APIs & AI-powered applications                  |
-| 🧪 Experiments           | Small technical projects to understand concepts       |
-
----
-
-## 📌 Featured Work
-
-> A selection of projects that represent what I'm currently learning and building.
-
-### 🌐 Full Stack Projects
-
-Building complete applications across the frontend, backend, API, and database layers.
-
-### 🛠️ Developer Tools
-
-Creating tools and experiments that explore developer workflows and software development itself.
-
-### 🔤 Programming Language Projects
-
-Exploring programming language concepts to better understand how languages and developer tools work.
-
-### 🤖 AI Projects
-
-Experimenting with AI and LLMs to understand where they can be useful in real software.
-
----
-
-## 📈 Currently Focused On
-
-```diff
-+ Strengthening programming fundamentals
-+ Building complete software projects
-+ Improving frontend & backend development
-+ Learning databases and API design
-+ Understanding software architecture
-+ Exploring developer tooling
-+ Exploring AI & LLMs
-+ Improving problem-solving skills
-+ Writing cleaner and more maintainable code
-```
-
----
-
-## 🧠 How I Learn
-
-I don't want to simply collect technologies.
-
-I want to understand them well enough to **build with them, debug them, improve them, and explain what I've built.**
-
-My approach is simple:
-
-```text
-Learn a concept
-      ↓
-Build something with it
-      ↓
-Run into problems
-      ↓
-Understand the problems
-      ↓
-Improve the implementation
-      ↓
-Document what I learned
-      ↓
-Build something better
-```
-
----
-
-## 📂 What You'll Find Here
-
-My GitHub is a record of my engineering journey.
-
-You'll find:
-
-* 💻 Projects
-* 🧪 Experiments
-* 🛠️ Developer tools
-* 🔤 Programming language work
-* 🤖 AI experiments
-* 📚 Learning projects
-* 📝 Technical documentation
-
-I try to keep my repositories focused on **real learning and real implementation**, rather than creating projects simply to fill a profile.
-
----
-
-## 🌱 Early Career. Serious About Engineering.
-
-I'm currently at the beginning of my professional software engineering journey.
-
-I don't claim to know everything.
-
-Instead, I'm focused on building the fundamentals, creating increasingly better projects, learning from experienced developers, and becoming someone who can **contribute meaningful engineering work to a team.**
-
-> **The goal isn't to look experienced.
-> The goal is to become genuinely good.**
-
----
-
-## 💼 Open to Remote Opportunities
-
-I'm interested in **remote software engineering opportunities**, including:
-
-* Software Engineering Internships
-* Junior Software Engineering Roles
-* Entry-Level Full Stack Roles
-* Backend Development Roles
-* Developer Tooling Opportunities
-
-I'm especially interested in environments where I can **learn from experienced engineers, contribute to production software, receive feedback, and grow quickly.**
-
----
+- Full-Stack Application Architecture
+- Generative AI & Agentic AI Engineering
+- LLM Integration, RAG & AI Workflows
+- AWS Cloud & Serverless Applications
+- CI/CD, Deployment & Production Reliability
+- System Design & Engineering Problem-Solving
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with developers, engineers, open-source contributors, and people building interesting things.
+I'm open to connecting with software engineers, engineering leaders, founders and recruiters.
 
-<p>
-  <a href="https://github.com/Nitin-bhatt46">
-    <img src="https://img.shields.io/badge/GitHub-Nitin--bhatt46-181717?style=for-the-badge&logo=github" />
-  </a>
-</p>
+**Interested in:** Full-Stack Software Engineer · AI Software Engineer · Generative AI Engineer · Remote Engineering Opportunities
 
----
+<div align="center">
 
-<p align="center">
-  <b>Building. Learning. Improving.</b><br>
-  <sub>One project at a time.</sub>
-</p>
+**Let's build useful software and solve meaningful problems.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,100:0D1117&height=100&section=footer" width="100%" />
+
+</div>
